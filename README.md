@@ -2,7 +2,7 @@
 
 ##  Présentation du projet
 
-Ce projet a été réalisé dans le cadre d’un **projet universitaire en Licence 2 Informatique(Année universitaire 2024-2025)**, dans le module de **Programmation Orientée Objet (POO)**.
+Ce projet a été réalisé dans le cadre d’un **projet universitaire en Licence 2 Informatique(Année universitaire 2023-2024)**, dans le module de **Programmation Orientée Objet (POO)**.
 
 Il s’agit d’une application Java permettant de **gérer l’état civil d’une mairie**, en prenant en compte les liens logiques entre les citoyens, les mariages, les divorces et les naissances.
 
